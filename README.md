@@ -24,13 +24,20 @@ sends has not been verified, so check your cooling under load.
 - [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) 0.9.6 with its PawnIO driver. Copy
   all its `.dll` files to `aorus-cooler-temp\lib`.
 
+## Your picture
+
+**Best size: 150 x 140 pixels** (width x height), as a PNG or JPG with a black background.
+
+Other sizes work too: the script scales the picture to fit that space and keeps its proportions, but small text and thin
+lines stay sharpest at exactly 150 x 140.
+
 ## Use
 
 Run the commands marked *admin* in an administrator terminal, and close AORUS Engine first.
 
 ```powershell
-# 1. Make the pictures, then look at cooler-logo\preview.png (a black background works best)
-powershell -ExecutionPolicy Bypass -File cooler-logo\logo.ps1 -Picture C:\path\logo.png
+# 1. Make the pictures, then look at cooler-logo\preview.png
+powershell -ExecutionPolicy Bypass -File cooler-logo\logo.ps1 -Picture C:\path\logo.png   # 150 x 140 pixels
 
 # 2. Upload them (admin). Do not turn the PC off or let it sleep until the window closes.
 powershell -ExecutionPolicy Bypass -File cooler-logo\logo.ps1 -Upload
