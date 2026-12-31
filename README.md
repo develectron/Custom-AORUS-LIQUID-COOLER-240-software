@@ -3,6 +3,8 @@
 Shows your own full-colour logo with the CPU and GPU temperature on the screen of an AORUS LIQUID COOLER 240, without
 AORUS Engine running in the background.
 
+![The cooler screen switching from the CPU temperature with a blue ring to the GPU temperature with a red ring](docs/demo.gif)
+
 - **CPU:** blue ring, temperature below the logo
 - **GPU:** red ring, temperature beside the text "GPU"
 
