@@ -1,0 +1,14 @@
+# Built files and logs
+*.exe
+*.log
+
+# Third-party libraries: get them from LibreHardwareMonitor (see README)
+aorus-cooler-temp/lib/
+
+# Gigabyte's program and pictures, and files made from them
+cooler-logo/upload/
+cooler-logo/restore/
+cooler_pictures.png
+
+# Your own pictures
+cooler-logo/*.png
